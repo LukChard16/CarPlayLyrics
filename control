@@ -1,0 +1,7 @@
+Package: com.123bnb.carplaylyrics
+Name: CarPlayLyrics
+Version: 3.2.1
+Architecture: iphoneos-arm64e
+Description: CarPlay 歌词插件：CarPlay 首页显示两行歌词，全屏播放页显示三行歌词（当前句放大高亮、前后句弱化显示），自动适配深色模式。需搭配 NeteaseLyricsSource 歌词源插件使用。
+Maintainer: 123bnb
+Depends: mobilesubstrate, firmware (>= 15.0)
