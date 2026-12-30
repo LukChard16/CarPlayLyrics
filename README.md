@@ -2,7 +2,7 @@
 
 CarPlay 歌词插件。在 CarPlay 首页显示两行歌词，在全屏播放页显示三行歌词（当前句放大高亮、前后句弱化显示），并自动适配深色模式。
 
-需搭配 [NeteaseLyricsSource](https://github.com/LukChard16/NeteaseLyricsSource) 歌词源插件使用。
+**必定与 [NeteaseLyricsSource](https://github.com/LukChard16/NeteaseLyricsSource) 歌词源插件配套使用，两者缺一不可**：本插件是显示端，负责把系统播放信息里的歌词渲染到 CarPlay；`NeteaseLyricsSource` 是数据源端，负责从网易云音乐采集当前句与下一句并写进系统 `nowPlayingInfo` 的 `title`。单独安装任意一个都无法显示 CarPlay 歌词，必须两个同时安装、版本配套（本版对应 NeteaseLyricsSource 1.0）。
 
 ## 当前版本：3.2.1
 
@@ -19,7 +19,7 @@ CarPlay 歌词插件。在 CarPlay 首页显示两行歌词，在全屏播放页
 - iOS 15.0 及以上
 - Theos（roothide 方案）
 - `mobilesubstrate`
-- 歌词源插件 `NeteaseLyricsSource`
+- 歌词源插件 `NeteaseLyricsSource` 1.0（必需，缺一不可）
 
 ## 源码结构
 
